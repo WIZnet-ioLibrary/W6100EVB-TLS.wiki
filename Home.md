@@ -86,7 +86,7 @@ In case of used to TrueSTUDIO, It is the same as HTTP Server example.
 ## Code review
 - main.c code flow
 <p align="center">
-  <img width="90%" src="W6100EVB-TLS-FlowChart.png" />
+  <img width="50%" src="W6100EVB-TLS-FlowChart.png" />
 </p>
 
 ## Test packet capture file
